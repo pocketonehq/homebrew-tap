@@ -5,21 +5,21 @@
 class Pocketone < Formula
   desc "PocketOne, a community fork of PocketBase with extensions (pages, pocker and more)"
   homepage "https://github.com/pocketonehq/pocketone"
-  version "0.0.1-alpha.14"
+  version "0.0.1-alpha.15"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.14/pocketone_0.0.1-alpha.14_darwin_amd64.zip"
-      sha256 "f00a97f5d34e8a299caa9833b683d406aeb9cabdb1e7766ec9faa1dbfc215bdf"
+      url "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.15/pocketone_0.0.1-alpha.15_darwin_amd64.zip"
+      sha256 "15480d9737530f2e7ccb59df8f8f824f7aeef2d8087957f30d293f43d1a64dfc"
 
       define_method(:install) do
         bin.install "pocketone"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.14/pocketone_0.0.1-alpha.14_darwin_arm64.zip"
-      sha256 "c1aedbf1855674dbd98443353be1f5475fae32d31a60f1612168e9965e85c92a"
+      url "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.15/pocketone_0.0.1-alpha.15_darwin_arm64.zip"
+      sha256 "32ed22f37c1d16a2751eed3522c0ff5f1cbc3a033736d3797528b3382eb1e4de"
 
       define_method(:install) do
         bin.install "pocketone"
@@ -29,15 +29,15 @@ class Pocketone < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.14/pocketone_0.0.1-alpha.14_linux_amd64.zip"
-      sha256 "80c7e4b83927ddc114aebfffc78378d0cffa5a5b932790606e9093f282f909e7"
+      url "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.15/pocketone_0.0.1-alpha.15_linux_amd64.zip"
+      sha256 "151ad0f71e1065f057cd2427388e00a4c825ba2a97e8f0fb53db45df781803ac"
       define_method(:install) do
         bin.install "pocketone"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.14/pocketone_0.0.1-alpha.14_linux_arm64.zip"
-      sha256 "16b5c3cf41461cfc2d113b47a37c2506489119dfa2af9e808478fc9ad6a17f89"
+      url "https://github.com/pocketonehq/pocketone/releases/download/v0.0.1-alpha.15/pocketone_0.0.1-alpha.15_linux_arm64.zip"
+      sha256 "912e9be372a5eef89b489c34217f3791f6f5aa3c900eeb7d927e51645624da2a"
       define_method(:install) do
         bin.install "pocketone"
       end
